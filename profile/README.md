@@ -51,7 +51,7 @@ Newest first. Versions link to the author's PDFs on Zenodo (v1.0 = as submitted,
 - [`article.2018-iv-open-ll`](https://github.com/dl-archive/article.2018-iv-open-ll) – [v1.0](https://doi.org/10.5281/zenodo.24176589) / [v1.1](https://doi.org/10.5281/zenodo.24178844)
 - `chapter.2018-gpu360-multi-frame-sampling` – not archived yet
 - [`article.2017-web3d-progressive`](https://github.com/dl-archive/article.2017-web3d-progressive) – [v1.0](https://doi.org/10.5281/zenodo.24221700) / [v1.1](https://doi.org/10.5281/zenodo.24229504)
-- [`article.2017-ivapp-aggregation-swmaps`](https://github.com/dl-archive/article.2017-ivapp-aggregation-swmaps) – v1.0-camera-ready
+- [`article.2017-ivapp-aggregation-swmaps`](https://github.com/dl-archive/article.2017-ivapp-aggregation-swmaps) – [v1.0](https://doi.org/10.5281/zenodo.24221799)
 - [`article.2017-iv-mixed-projection`](https://github.com/dl-archive/article.2017-iv-mixed-projection) – [v1.0](https://doi.org/10.5281/zenodo.24220716) / [v1.1](https://doi.org/10.5281/zenodo.24221318)
 - [`article.2016-web3d-declarative-treemaps`](https://github.com/dl-archive/article.2016-web3d-declarative-treemaps) – [v1.0](https://doi.org/10.5281/zenodo.24220759) / [v1.1](https://doi.org/10.5281/zenodo.24221324)
 - `poster.2016-siggraph-multi-frame-sampling` – not archived yet
