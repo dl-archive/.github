@@ -63,5 +63,5 @@ Newest first. Versions link to the author's PDFs on Zenodo (v1.0 = as submitted,
 - `poster.2014-expressive-parameter-painting` – not archived yet
 - [`article.2013-web3d-web-based-swmaps`](https://github.com/dl-archive/article.2013-web3d-web-based-swmaps) – [v1.0](https://doi.org/10.5281/zenodo.24220772) / [v1.1](https://doi.org/10.5281/zenodo.24221347)
 - [`article.2012-vmv-sky-phenomena`](https://github.com/dl-archive/article.2012-vmv-sky-phenomena) – [v1.0](https://doi.org/10.5281/zenodo.24220796) / [v1.1](https://doi.org/10.5281/zenodo.24221329)
-- [`thesis.2012-mt-sky-rendering`](https://github.com/dl-archive/thesis.2012-mt-sky-rendering) – v1.0-camera-ready
-- [`thesis.2009-bt-pencil-synthesis`](https://github.com/dl-archive/thesis.2009-bt-pencil-synthesis) – v1.0-camera-ready
+- [`thesis.2012-mt-sky-rendering`](https://github.com/dl-archive/thesis.2012-mt-sky-rendering) – [v1.0](https://doi.org/10.5281/zenodo.24860125)
+- [`thesis.2009-bt-pencil-synthesis`](https://github.com/dl-archive/thesis.2009-bt-pencil-synthesis) – [v1.0](https://doi.org/10.5281/zenodo.24860121)
