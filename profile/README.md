@@ -20,7 +20,7 @@ Naming: `<type>.<year>-<venue>-<topic>`, where type ∈ {`article`, `journal`, `
 
 Newest first. Versions link to the author's PDFs on Zenodo (v1.0 = as submitted, v1.x = revised).
 
-- `thesis.2024-dt-embedded-treemaps` – not archived yet
+- [`thesis.2024-dt-embedded-treemaps`](https://github.com/dl-archive/thesis.2024-dt-embedded-treemaps) – [v1.0 (publishUP)](https://doi.org/10.25932/publishup-63201)
 - [`chapter.2023-ivapp-software-forest-extended`](https://github.com/dl-archive/chapter.2023-ivapp-software-forest-extended) – [v1.0](https://doi.org/10.5281/zenodo.24122132)
 - [`article.2022-web3d-scatter-plot-density`](https://github.com/dl-archive/article.2022-web3d-scatter-plot-density) – [v1.0](https://doi.org/10.5281/zenodo.24061771) / [v1.1](https://doi.org/10.5281/zenodo.24062346)
 - `article.2022-vinci-topicmodel-benchmark` – not archived yet
@@ -63,5 +63,5 @@ Newest first. Versions link to the author's PDFs on Zenodo (v1.0 = as submitted,
 - `poster.2014-expressive-parameter-painting` – not archived yet
 - [`article.2013-web3d-web-based-swmaps`](https://github.com/dl-archive/article.2013-web3d-web-based-swmaps) – [v1.0](https://doi.org/10.5281/zenodo.24220772) / [v1.1](https://doi.org/10.5281/zenodo.24221347)
 - [`article.2012-vmv-sky-phenomena`](https://github.com/dl-archive/article.2012-vmv-sky-phenomena) – [v1.0](https://doi.org/10.5281/zenodo.24220796) / [v1.1](https://doi.org/10.5281/zenodo.24221329)
-- `thesis.2012-mt-sky-rendering` – not archived yet
-- `thesis.2009-bt-pencil-synthesis` – not archived yet
+- [`thesis.2012-mt-sky-rendering`](https://github.com/dl-archive/thesis.2012-mt-sky-rendering) – v1.0-camera-ready
+- [`thesis.2009-bt-pencil-synthesis`](https://github.com/dl-archive/thesis.2009-bt-pencil-synthesis) – v1.0-camera-ready
