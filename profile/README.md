@@ -56,7 +56,7 @@ Newest first. Versions link to the author's PDFs on Zenodo (v1.0 = as submitted,
 - [`article.2016-web3d-declarative-treemaps`](https://github.com/dl-archive/article.2016-web3d-declarative-treemaps) – [v1.0](https://doi.org/10.5281/zenodo.24220759) / [v1.1](https://doi.org/10.5281/zenodo.24221324)
 - [`poster.2016-siggraph-multi-frame-sampling`](https://github.com/dl-archive/poster.2016-siggraph-multi-frame-sampling) – [v1.0](https://doi.org/10.5281/zenodo.24902512)
 - [`article.2016-iv-sketchiness-treemaps`](https://github.com/dl-archive/article.2016-iv-sketchiness-treemaps) – [v1.0](https://doi.org/10.5281/zenodo.24220783) / [v1.1](https://doi.org/10.5281/zenodo.24221330)
-- [`chapter.2016-gpupro-multi-frame-sampling`](https://github.com/dl-archive/chapter.2016-gpupro-multi-frame-sampling) – v1.1-revised
+- [`chapter.2016-gpupro-multi-frame-sampling`](https://github.com/dl-archive/chapter.2016-gpupro-multi-frame-sampling) – [v1.0](https://doi.org/10.5281/zenodo.24905300)
 - `journal.2016-cgf-oilpaint-stylization` – not archived yet
 - [`article.2015-cgvc-natural-metaphors`](https://github.com/dl-archive/article.2015-cgvc-natural-metaphors) – [v1.0](https://doi.org/10.5281/zenodo.24221664) / [v1.1](https://doi.org/10.5281/zenodo.24229520)
 - `article.2015-cae-oilpaint-stylization` – not archived yet
